@@ -755,3 +755,11 @@ loaded this log automatically, so the rule survived the new session.
 **Still unclear:** explain-back questions for Lessons 1b–9 (study chat).
 
 **Next session starts with:** the hosting comparison (Render / Railway / Fly.io) to settle ISS-075 decisions 2 and 3; then ISS-063 (GitHub settings) and ISS-069 (demo video).
+
+## 2026-11-12 — Picking up: where are we?
+
+**Where we are:** no code changes since `v0.9.0` (2026-11-05). On 2026-11-06, after the live demo, we added `lessons/journey-so-far.md` (everything built and learned, phase by phase), a first-principles topic map (Layers 0–8, about 55 topics, from "everything is numbers" up to hosting), and taught concepts 1–3: what a language model is, tokens and chunks, embeddings.
+
+**Still unclear:** the three check questions on concepts 1–3 are unanswered; the explain-back questions for Lessons 1b–9.
+
+**Next session starts with:** either the first-principles study track (Layer 0, topic 0.1), or the hosting comparison (Render / Railway / Fly.io) for ISS-075 decisions 2 and 3.
