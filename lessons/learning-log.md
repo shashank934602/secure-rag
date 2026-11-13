@@ -763,3 +763,9 @@ loaded this log automatically, so the rule survived the new session.
 **Still unclear:** the three check questions on concepts 1–3 are unanswered; the explain-back questions for Lessons 1b–9.
 
 **Next session starts with:** either the first-principles study track (Layer 0, topic 0.1), or the hosting comparison (Render / Railway / Fly.io) for ISS-075 decisions 2 and 3.
+
+## 2026-11-13 — Picking up
+
+**Where we are:** unchanged since 2026-11-12: `v0.9.0` released, nothing in progress. The owner chooses the next track: study (first principles, topic 0.1) or build (hosting comparison for ISS-075).
+
+**Next session starts with:** whichever track was chosen today.
