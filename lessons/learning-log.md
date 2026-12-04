@@ -783,3 +783,5 @@ loaded this log automatically, so the rule survived the new session.
 **Next session starts with:** the owner's pick: a Claude guard for role-play attacks (the 74% → 95% gap), a generator comparison, a Claude eval judge, or automated red-teaming.
 
 **Update — back to basics:** the owner said they didn't understand the project itself. Restarted from zero with one analogy (a careful company librarian: finds only the pages you're allowed to see, answers only from them, shows the page, double-checks, writes it in a logbook) before any more planning. Production work waits until this is clear.
+
+**Update — agents:** the owner asked "what is agentic AI?" and "what is a multi-agent project?". Plain answer: an **agent** is an AI that decides its own next step in a loop (think → use a tool → look at the result → repeat) until the job is done; **multi-agent** means several such AIs, each with one job, passing work between them. Our project is deliberately **not** an agent: it is a fixed checklist (a workflow), because for security we want the same steps every time.
