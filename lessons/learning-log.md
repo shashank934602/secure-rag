@@ -781,3 +781,5 @@ loaded this log automatically, so the rule survived the new session.
 - **Changing a pinned model is a decision, not a swap:** the eval gate checks model pins, so any switch needs a new baseline, and the judge must stay a different model family from the generator.
 
 **Next session starts with:** the owner's pick: a Claude guard for role-play attacks (the 74% → 95% gap), a generator comparison, a Claude eval judge, or automated red-teaming.
+
+**Update — back to basics:** the owner said they didn't understand the project itself. Restarted from zero with one analogy (a careful company librarian: finds only the pages you're allowed to see, answers only from them, shows the page, double-checks, writes it in a logbook) before any more planning. Production work waits until this is clear.
