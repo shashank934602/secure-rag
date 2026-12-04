@@ -769,3 +769,15 @@ loaded this log automatically, so the rule survived the new session.
 **Where we are:** unchanged since 2026-11-12: `v0.9.0` released, nothing in progress. The owner chooses the next track: study (first principles, topic 0.1) or build (hosting comparison for ISS-075).
 
 **Next session starts with:** whichever track was chosen today.
+
+## 2026-12-04 — What can $200 of Claude API credit do?
+
+**Where we are:** unchanged: `v0.9.0`, nothing in progress. The owner has about $200 of Claude API credit and asked what it can be used for.
+
+**What we learned:**
+- **Cost per question** depends on the model: at about 5,000 tokens in and 500 out, Claude Haiku 5.5 is about $0.001, Sonnet 5.5 about $0.015, Opus 5.5 about $0.03 (our Groq setup measured $0.0005). $200 is hundreds of thousands of questions on Haiku, or thousands on Opus.
+- **Experiments are cheap; traffic is what costs.** Running our whole security eval through a Claude guard costs cents; the money only goes fast when real users ask questions.
+- **Claude doesn't make embeddings**, so Mistral stays for search.
+- **Changing a pinned model is a decision, not a swap:** the eval gate checks model pins, so any switch needs a new baseline, and the judge must stay a different model family from the generator.
+
+**Next session starts with:** the owner's pick: a Claude guard for role-play attacks (the 74% → 95% gap), a generator comparison, a Claude eval judge, or automated red-teaming.
