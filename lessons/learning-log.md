@@ -787,3 +787,20 @@ loaded this log automatically, so the rule survived the new session.
 **Update — agents:** the owner asked "what is agentic AI?" and "what is a multi-agent project?". Plain answer: an **agent** is an AI that decides its own next step in a loop (think → use a tool → look at the result → repeat) until the job is done; **multi-agent** means several such AIs, each with one job, passing work between them. Our project is deliberately **not** an agent: it is a fixed checklist (a workflow), because for security we want the same steps every time.
 
 **Update — where agents could fit:** around the fixed security checklist, never inside it. Candidates: a red-team agent that invents attacks (for the 74% → 95% gap), a two-step question agent for ISS-017 that uses the same permission-checked search, a document-check agent at upload time, and a logbook-watcher agent. Rule: an agent gets the user's permissions and nothing more.
+
+## 2026-12-07 — Planning a red-team agent; the flow again
+
+**Where we are:** `v0.9.0`. Picked the next build: a **red-team agent** (Claude invents attacks against the front-door guard and saves the ones that get through) plus a **Claude Haiku second-opinion guard** to close the gap (74% → 95%, gate G2). Plan shown; design doc waits for the owner's OK.
+
+**What we learned:**
+- An attacker agent **finds** holes; it doesn't fix them. On its own it can push the score down, so it comes paired with a fix and a measurement.
+- Attacking only the front-door guard is free and fast (no Docker, thousands of tries); attacking the whole app comes later.
+- The flow from question to answer, walked through with alice's "annual leave" question.
+
+**How we learned it:** ran the app locally (Docker), asked questions in the browser, then traced one question step by step.
+
+**What I can now explain:** _(owner to fill in)_
+
+**Still unclear:** _(owner to fill in)_
+
+**Next session starts with:** the owner's OK on the plan → short design doc → step 1, the attacker agent.
