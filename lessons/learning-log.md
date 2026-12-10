@@ -804,3 +804,17 @@ loaded this log automatically, so the rule survived the new session.
 **Still unclear:** _(owner to fill in)_
 
 **Next session starts with:** the owner's OK on the plan → short design doc → step 1, the attacker agent.
+
+## 2026-12-10 — Next project chosen: a job-hunt agent
+
+**Where we are:** Secure RAG unchanged at `v0.9.0`. The owner wants something useful; chose a personal **job-hunt agent** (search → score → tailored CV/letter from true facts → human approval → submit → track), run with the **Claude subscription only** via `claude -p`. New folder `../job-hunt-agent` with a design draft (local git, not pushed).
+
+**What we learned:** tokens and cost for 30 applications a day (~760k tokens, ≈ $1.30/day on the API); subscription vs API rules (subscription drives Claude Code on your own machine; your own app calling the API needs a key); why auto-apply keeps a human approval and avoids LinkedIn automation and CAPTCHA bypass.
+
+**How it connects:** the "only true facts" truth check is Secure RAG's "answer only from the pages" idea, reused.
+
+**What I can now explain:** _(owner to fill in)_
+
+**Still unclear:** _(owner to fill in)_
+
+**Next session starts with:** the job-hunt design's open questions (country, Pro or Max, GitHub repo or local).
