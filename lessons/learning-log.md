@@ -818,3 +818,17 @@ loaded this log automatically, so the rule survived the new session.
 **Still unclear:** _(owner to fill in)_
 
 **Next session starts with:** the job-hunt design's open questions (country, Pro or Max, GitHub repo or local).
+
+## 2026-12-11 — Where we are: two money decisions, one product question
+
+**Where we are:** Secure RAG unchanged at `v0.9.0`. Job-hunt agent: design draft only (`../job-hunt-agent`, local git `8769a52`), now strictly **subscription only**. New goal from the owner: a **production product that scales and makes money**.
+
+**What we learned:** the subscription is for your own use; a product other people use needs an API key, so each customer costs money per use and the price must cover it. The $200 API credit is enough to launch and test, not to scale. Secure RAG (private-document chat with security and an audit trail) is closer to something businesses pay for than an auto-apply tool.
+
+**How we learned it:** comparing what the subscription allows with what a paid product needs.
+
+**What I can now explain:** _(owner to fill in)_
+
+**Still unclear:** _(owner to fill in)_
+
+**Next session starts with:** the owner's answer to "who would pay for it?"; then pick the product and write its design.
